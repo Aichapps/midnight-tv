@@ -1,0 +1,16 @@
+name: A mistake in religious content
+description: A verse, hadith, du'a, tafsir, prayer time or guide that looks wrong
+labels: [content]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and where is it?
+      description: The page in Midnight, and the exact words. A photo helps.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: What should it be?
+      description: Please give a source we can check, such as the surah and verse, the book, or your mosque's published times.

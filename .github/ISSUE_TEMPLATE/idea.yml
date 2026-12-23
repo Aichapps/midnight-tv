@@ -1,0 +1,10 @@
+name: An idea
+description: Suggest something for Midnight
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you or your family?
+    validations:
+      required: true

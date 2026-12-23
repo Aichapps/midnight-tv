@@ -1,0 +1,35 @@
+name: Something doesn't work
+description: Report a problem with Midnight or the phone app
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English, French or Arabic. Please leave out your PIN and family photos, because this page is public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see? A photo of the TV helps.
+    validations:
+      required: true
+  - type: input
+    id: tv
+    attributes:
+      label: TV brand and Android version
+      placeholder: TCL, Android 11
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Midnight version
+      description: In the phone app, under Settings, Updates
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem?
+      options: [Installation, Prayer times or adhan, Quran, Adhkar, Children, Home screen and themes, Phone app, Something else]
+    validations:
+      required: true

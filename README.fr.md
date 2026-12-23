@@ -1,0 +1,53 @@
+<p align="center"><img src="images/banner.png" alt="Midnight, un écran d'accueil apaisant pour Android TV" width="100%"></p>
+
+<p align="center"><a href="README.md">English</a> · <b>Français</b> · <a href="README.ar.md">العربية</a></p>
+
+Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires de prière et adhan, Coran, adhkar et apprentissage pour les enfants. Une application pour téléphone l'installe et sert de télécommande. Sans publicité, sans compte.
+
+> **[Télécharger la dernière version](../../releases/latest)**. Commencez par `MidnightRemote` sur votre téléphone : il installe Midnight sur la TV.
+
+<p align="center"><img src="images/home.jpg" alt="L'écran d'accueil : horaires de la mosquée, météo et Coran" width="100%"></p>
+
+<table>
+<tr>
+<td width="38%" align="center"><img src="images/ayat.jpg" alt="Le verset récité"><br><sub>Le verset récité</sub></td>
+<td width="38%" align="center"><img src="images/mushaf.jpg" alt="Le mushaf, avec les couleurs du tajwid"><br><sub>Le mushaf, avec les couleurs du tajwid</sub></td>
+<td width="24%" align="center" rowspan="2"><img src="images/remote.jpg" alt="L'application du téléphone"><br><sub>L'application du téléphone</sub></td>
+</tr>
+<tr>
+<td width="38%" align="center"><img src="images/kids.jpg" alt="Enfants et famille"><br><sub>Enfants et famille</sub></td>
+<td width="38%" align="center"><img src="images/screensaver.jpg" alt="L'économiseur d'écran"><br><sub>L'économiseur d'écran</sub></td>
+</tr>
+</table>
+
+## Ce que fait Midnight
+
+- **Prière :** horaires de votre ville ou de votre mosquée sur [Mawaqit](https://mawaqit.net), adhan même dans une autre application, rappel avant la prière, adhkar et tasbih
+- **Coran :** nombreux récitateurs, verset récité en plein écran avec traduction et 13 tafsirs, mushaf de 604 pages selon Qalun, mémorisation selon Qalun ou Hafs
+- **Enfants :** cartes illustrées, jeux, lettres arabes, histoires des prophètes tirées du Coran sans représenter de personnes
+- **Accueil :** vos applications, la météo, La Mecque et Médine en direct, des thèmes qui suivent l'heure et le temps
+- **Téléphone :** pavé tactile, volume, saisie de texte, envoi de vidéos YouTube, de photos et de vidéos vers la TV, suivi du verset et notifications de prière
+
+## Il vous faut
+
+- Une Android TV ou Google TV sous Android 8 ou plus récent
+- Un téléphone Android 7 ou plus récent, sur le même Wi-Fi
+
+Pour l'instant, Midnight n'a été testé que sur une TV, une TCL sous Android 11. Si vous l'essayez sur une autre, [dites-nous comment ça s'est passé](../../issues/new/choose).
+
+## Installation
+
+1. Téléchargez `MidnightRemote` depuis [Releases](../../releases) sur votre téléphone, ouvrez-le et autorisez l'installation.
+2. Sur la TV, ouvrez **Paramètres → Système → À propos** et appuyez sept fois sur OK sur **Build de l'OS Android TV**. Dans **Options pour les développeurs**, activez **Débogage USB** (et **Débogage réseau** s'il est proposé).
+3. Dans l'application du téléphone, qui est en anglais, ouvrez **Settings → TVs**, touchez votre TV, puis **Continue**. Choisissez **Autoriser** sur la TV.
+4. Terminez la configuration sur la TV.
+
+Certaines TV récentes exigent un code d'association, ce que l'application ne gère pas encore.
+
+## Bon à savoir
+
+- Les guides des ablutions et de la prière suivent pour l'instant l'école malikite.
+- Les horaires sont calculés selon la méthode de votre pays, que vous pouvez changer. Si votre mosquée a d'autres horaires, suivez votre mosquée.
+- Pour retrouver l'ancien écran d'accueil, ouvrez **Settings → The TV's home screen → Bring back the original home screen** dans l'application du téléphone. Faites-le **avant** de désinstaller Midnight, sinon la TV pourrait démarrer sur un écran vide.
+
+[Confidentialité (en anglais)](PRIVACY.md) · [Signaler un problème ou proposer une idée](../../issues/new/choose)
