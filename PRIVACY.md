@@ -27,6 +27,10 @@ Like any website, these services can see your internet address when an app conta
 
 Voice search uses the speech service already on your TV, often Google's, under that service's own rules.
 
+## The website
+
+The page at aichapps.github.io/midnight-tv has no cookies, no tracking and no outside fonts. GitHub hosts it, so GitHub can see your internet address. When you press Download, your browser asks GitHub for the newest version. Your language choice is remembered in your own browser only.
+
 ## Location
 
 The apps don't use GPS. You choose a city, and nothing more exact is used.

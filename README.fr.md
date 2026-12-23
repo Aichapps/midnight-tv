@@ -1,6 +1,6 @@
 <p align="center"><img src="images/banner.png" alt="Midnight, un écran d'accueil apaisant pour Android TV" width="100%"></p>
 
-<p align="center"><a href="README.md">English</a> · <b>Français</b> · <a href="README.ar.md">العربية</a></p>
+<p align="center"><a href="README.md">English</a> · <b>Français</b> · <a href="README.ar.md">العربية</a> · <a href="https://aichapps.github.io/midnight-tv/#fr">Site web</a></p>
 
 Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires de prière et adhan, Coran, adhkar et apprentissage pour les enfants. Une application pour téléphone l'installe et sert de télécommande. Sans publicité, sans compte.
 

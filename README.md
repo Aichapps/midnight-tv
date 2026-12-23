@@ -1,6 +1,6 @@
 <p align="center"><img src="images/banner.png" alt="Midnight, a calm home screen for Android TV" width="100%"></p>
 
-<p align="center"><b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.ar.md">العربية</a></p>
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.ar.md">العربية</a> · <a href="https://aichapps.github.io/midnight-tv/#en">Website</a></p>
 
 Midnight turns an Android TV into a calm home for the family: prayer times and adhan, Quran, adhkar, and learning for children. A phone app installs it and works as its remote. No ads, no account.
 

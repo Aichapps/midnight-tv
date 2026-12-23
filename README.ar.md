@@ -1,6 +1,6 @@
 <p align="center"><img src="images/banner.png" alt="Midnight، شاشة رئيسية هادئة لأجهزة Android TV" width="100%"></p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.fr.md">Français</a> · <b>العربية</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.fr.md">Français</a> · <b>العربية</b> · <a href="https://aichapps.github.io/midnight-tv/#ar">الموقع</a></p>
 
 <div dir="rtl">
 
