@@ -27,6 +27,7 @@ Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires
 - **Enfants :** cartes illustrées, jeux, lettres arabes, histoires des prophètes tirées du Coran sans représenter de personnes
 - **Accueil :** vos applications, la météo, La Mecque et Médine en direct, des thèmes qui suivent l'heure et le temps
 - **Téléphone :** pavé tactile, volume, saisie de texte, envoi de vidéos YouTube, de photos et de vidéos vers la TV, suivi du verset et notifications de prière
+- **Aider à distance :** voir l'écran de la TV sur le téléphone et la contrôler depuis une autre maison, après accord sur la TV. Les commandes sont chiffrées ; le contrôle à distance est gratuit pendant les tests et pourra devenir une option payante. Tout ce qui marche sur votre Wi-Fi reste gratuit
 
 ## Il vous faut
 
@@ -39,13 +40,15 @@ Pour l'instant, Midnight n'a été testé que sur une TV, une TCL sous Android 1
 
 1. Téléchargez `MidnightRemote` depuis [Releases](../../releases) sur votre téléphone, ouvrez-le et autorisez l'installation.
 2. Sur la TV, ouvrez **Paramètres → Système → À propos** et appuyez sept fois sur OK sur **Build de l'OS Android TV**. Dans **Options pour les développeurs**, activez **Débogage USB** (et **Débogage réseau** s'il est proposé).
-3. Dans l'application du téléphone, qui est en anglais, ouvrez **Settings → TVs**, touchez votre TV, puis **Continue**. Choisissez **Autoriser** sur la TV.
+3. Dans l'application du téléphone, ouvrez **Menu → Téléviseurs**, touchez votre TV, puis **Continuer**. Choisissez **Autoriser** sur la TV.
 4. Terminez la configuration sur la TV.
 
-Certaines TV récentes exigent un code d'association, ce que l'application ne gère pas encore.
+Si votre TV n'a que le **Débogage sans fil**, activez-le : l'application demande alors le code à six chiffres affiché par la TV.
 
 ## Bon à savoir
 
+- Chaque téléphone a sa propre clé. Sur la TV, **Paramètres → Télécommande & mises à jour → Téléphones** montre la liste et permet d'en retirer un sans toucher aux autres. Un signe rouge reste sur la TV tant qu'un téléphone voit l'écran.
+- En cas de problème, **Réglages → Envoyer un rapport** dans l'application du téléphone rassemble les informations utiles. Vous les voyez avant de les envoyer.
 - Les guides des ablutions et de la prière suivent pour l'instant l'école malikite.
 - Les horaires sont calculés selon la méthode de votre pays, que vous pouvez changer. Si votre mosquée a d'autres horaires, suivez votre mosquée.
 - Pour retrouver l'ancien écran d'accueil, ouvrez **Settings → The TV's home screen → Bring back the original home screen** dans l'application du téléphone. Faites-le **avant** de désinstaller Midnight, sinon la TV pourrait démarrer sur un écran vide.

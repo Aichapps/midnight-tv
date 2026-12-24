@@ -1,14 +1,35 @@
 # Privacy
 
-Midnight has no account, no ads, no analytics and no server of its own. The developer receives nothing from your TV or phone.
+Midnight has no account, no ads and no analytics. It has one small server, used only if you turn on **control from anywhere** (see below). The developer can't read anything that passes through it.
 
 ## What stays at home
 
 - Settings, prayer choices, hifz progress, bookmarks and profiles are stored on the TV.
 - Your voice recordings and family photos go from the phone to the TV over your own Wi-Fi, and are stored there. The phone also keeps a copy of the recordings.
 - Photos, videos and audio you play from the phone go straight to the TV over your Wi-Fi. The TV deletes the photos when you close them, and never stores the videos.
-- Crash reports are saved on the TV only. Nobody sees them unless you send them yourself.
+- Crash reports are saved on the TV and the phone only. Nobody sees them unless you send them yourself.
 - Removing the apps removes this data.
+
+## Seeing the TV's screen from a phone
+
+This is off until someone allows that phone on the TV.
+
+- The TV sends still pictures of its screen, without sound, only while the phone shows that page. A red sign stays on the TV during that time.
+- The pictures are encrypted between the TV and the phone. Neither keeps them, unless you choose **Save screenshot** on the phone.
+- You can turn it off for each phone on the TV: **Settings → Remote & updates → Phones**.
+
+## Send a report
+
+The phone app can put together a report when something doesn't work: the models and Android versions of the TV and the phone, free memory and storage, a few settings, how many phones the TV knows, the latest connection times and errors. It leaves out your PIN, your keys, your city and the phones' names. You read it first and choose who gets it. Nothing is sent by itself.
+
+## Control from anywhere
+
+This is off until someone allows it on the TV. When it is on:
+
+- The TV and your phone each keep a connection to Midnight's server, which runs on Cloudflare. It passes messages from one to the other.
+- The messages are encrypted on the phone and on the TV, with a key the phone got from the TV at home, over your Wi-Fi. Each phone has its own. The server doesn't have the keys.
+- The server stores no messages. It can see that a TV and a phone are connected, when, and how large the messages are. Cloudflare can see their internet addresses.
+- On the TV you can turn it off for one phone, or for all of them.
 
 ## What the apps connect to
 
@@ -23,6 +44,8 @@ Like any website, these services can see your internet address when an app conta
 | alquran.cloud | Quran text and translations | The surah or verse requested |
 | githubusercontent.com | Tafsir | The verse requested |
 | youtube.com, ytimg.com | Makkah and Madinah live, and the videos you choose from the phone, with their titles and pictures | The usual data of a YouTube video, under YouTube's own rules |
+| midnight-relay.aichapps.workers.dev | Control from anywhere, only if you turn it on | Encrypted messages between your phone and your TV |
+| aichapps.github.io | Where that server is, only if you use control from anywhere | A request for one small file |
 | github.com | New versions of the apps | The version check, once a day. You can turn it off |
 
 Voice search uses the speech service already on your TV, often Google's, under that service's own rules.
@@ -45,7 +68,15 @@ The apps don't use GPS. You choose a city, and nothing more exact is used.
 
 ## The remote and your Wi-Fi
 
-The phone talks to the TV directly over your Wi-Fi, protected by a 4-digit PIN. This traffic is not encrypted, so use it on a network you trust. Anyone with the PIN on your Wi-Fi can control Midnight, and the whole TV if you turned on **Remote in every app**.
+At home, the phone talks to the TV directly over your Wi-Fi. You type the PIN from the TV once; the phone then gets a key of its own, and its commands, the TV's answers, recordings and photos are encrypted. After ten wrong PINs the TV stops accepting new ones for a while.
+
+What is not encrypted at home:
+
+- Videos and audio you play from the phone. They go straight to the TV through a link that is hard to guess and ends with the playback.
+- The remote in a web browser, and phone apps older than 1.2. They send the PIN as it is. If you use neither, turn them off on the TV: **Settings → Remote & updates → Phones → Browser and older phone apps**.
+- An update file you send to the TV. It holds nothing private, and the TV checks that it arrived unchanged.
+
+Anyone who can read the PIN on your TV can add a phone. The TV says so when one is added, and you can remove it there. A phone can control the whole TV if you turned on **Remote in every app**.
 
 ## Questions
 
