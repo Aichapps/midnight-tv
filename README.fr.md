@@ -29,6 +29,8 @@ Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires
 - **Téléphone :** pavé tactile, volume, saisie de texte, envoi de vidéos YouTube, de photos et de vidéos vers la TV, suivi du verset et notifications de prière
 - **Aider à distance :** voir l'écran de la TV sur le téléphone et la contrôler depuis une autre maison, après accord sur la TV. Les commandes sont chiffrées ; le contrôle à distance est gratuit pendant les tests et pourra devenir une option payante. Tout ce qui marche sur votre Wi-Fi reste gratuit
 
+<p align="center"><img src="images/see-the-tv.jpg" alt="L'application du téléphone montrant l'écran de la TV, avec la télécommande en dessous" width="32%"><br><sub>L'écran de la TV sur le téléphone, ici en données mobiles</sub></p>
+
 ## Il vous faut
 
 - Une Android TV ou Google TV sous Android 8 ou plus récent

@@ -56,6 +56,8 @@ Midnight turns an Android TV into a calm home for the family: prayer times and a
 - A notification at each prayer, if you want one, with a button that stops the adhan on the TV
 - English, French and Arabic
 
+<p align="center"><img src="images/see-the-tv.jpg" alt="The phone app showing the TV's screen, with the remote under it" width="32%"><br><sub>See the TV from your phone, here on mobile data</sub></p>
+
 ## What you need
 
 - An Android TV or Google TV with Android 8 or newer
