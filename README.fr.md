@@ -50,4 +50,4 @@ Certaines TV récentes exigent un code d'association, ce que l'application ne g�
 - Les horaires sont calculés selon la méthode de votre pays, que vous pouvez changer. Si votre mosquée a d'autres horaires, suivez votre mosquée.
 - Pour retrouver l'ancien écran d'accueil, ouvrez **Settings → The TV's home screen → Bring back the original home screen** dans l'application du téléphone. Faites-le **avant** de désinstaller Midnight, sinon la TV pourrait démarrer sur un écran vide.
 
-[Confidentialité (en anglais)](PRIVACY.md) · [Signaler un problème ou proposer une idée](../../issues/new/choose)
+[Confidentialité (en anglais)](PRIVACY.md) · [Signaler un problème ou proposer une idée](../../issues/new/choose) · [Soutenir Midnight](https://aichapps.github.io/midnight-tv/support/#fr)

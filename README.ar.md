@@ -52,6 +52,6 @@
 - تُحسب المواقيت بالطريقة المعتمدة في بلدك ويمكنك تغييرها. وإن اختلفت عن مواقيت مسجدك فاتبع مسجدك.
 - للعودة إلى الشاشة الرئيسية السابقة، افتح في تطبيق الهاتف **Settings ← The TV's home screen ← Bring back the original home screen**. افعل ذلك **قبل** إزالة Midnight، وإلا فقد يبدأ التلفاز بشاشة فارغة.
 
-[الخصوصية (بالإنجليزية)](PRIVACY.md) · [الإبلاغ عن مشكلة أو اقتراح فكرة](../../issues/new/choose)
+[الخصوصية (بالإنجليزية)](PRIVACY.md) · [الإبلاغ عن مشكلة أو اقتراح فكرة](../../issues/new/choose) · [ادعم Midnight](https://aichapps.github.io/midnight-tv/support/#ar)
 
 </div>
