@@ -89,7 +89,7 @@ No account, no ads, no tracking. [Read what the apps connect to](PRIVACY.md).
 
 [Report a problem or suggest something](../../issues/new/choose). Please don't post your PIN or family photos.
 
-Midnight is free and stays free. If you'd like to help with its costs, you can [support it](https://aichapps.github.io/midnight-tv/support/#en).
+Prayer times, the Quran and everything at home are free, and stay free. If you'd like to help with its costs, you can [support it](https://aichapps.github.io/midnight-tv/support/#en).
 
 ## Thanks
 
