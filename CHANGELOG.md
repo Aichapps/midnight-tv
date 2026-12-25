@@ -1,5 +1,10 @@
 # Versions
 
+## 1.3.1
+
+- Ayat and the player on the home screen now share the same surah, place and volume
+- Closing the Makkah live no longer changes your surah
+
 ## 1.3
 
 - Family: send photos, voice messages and a few words from the phone to the TV, also from away. They wait on the TV's home screen until someone opens them
