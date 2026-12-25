@@ -5,10 +5,20 @@ Midnight has no account, no ads and no analytics. It has one small server, used 
 ## What stays at home
 
 - Settings, prayer choices, hifz progress, bookmarks and profiles are stored on the TV.
-- Your voice recordings and family photos go from the phone to the TV over your own Wi-Fi, and are stored there. The phone also keeps a copy of the recordings.
+- The voice recordings and photos for the children's cards go from the phone to the TV over your own Wi-Fi, and are stored there. The phone also keeps a copy of the recordings.
 - Photos, videos and audio you play from the phone go straight to the TV over your Wi-Fi. The TV deletes the photos when you close them, and never stores the videos.
 - Crash reports are saved on the TV and the phone only. Nobody sees them unless you send them yourself.
 - Removing the apps removes this data.
+
+## Messages for the family
+
+From the phone you can send photos, voice messages and a few words to the TV.
+
+- They are encrypted between the phone and the TV, at home and from away. From away they pass through Midnight's server, which can't read them and doesn't store them.
+- They are stored on the TV until someone deletes them there, or you delete them from the phone. After 200, the oldest ones that were opened are deleted.
+- A message the TV hasn't received yet waits on the phone. The phone deletes it once it has arrived.
+- Anyone using the TV can open them, and the photos can appear in its screensaver. You can turn that off: **Settings → Family**.
+- The TV tells the phone that sent a message whether it was opened. A phone only sees its own messages.
 
 ## Seeing the TV's screen from a phone
 
@@ -60,7 +70,7 @@ The apps don't use GPS. You choose a city, and nothing more exact is used.
 
 ## Permissions worth explaining
 
-- **Microphone (phone):** only to record your voice for the children's cards.
+- **Microphone (phone):** only to record your voice, for the children's cards and for messages to the family.
 - **Notifications (phone):** prayer times and new versions.
 - **Display over other apps (TV):** the adhan and reminders while another app is open.
 - **Install apps:** only for Midnight's own updates, which Android asks you to confirm.

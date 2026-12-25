@@ -1,5 +1,11 @@
 # Versions
 
+## 1.3
+
+- Family: send photos, voice messages and a few words from the phone to the TV, also from away. They wait on the TV's home screen until someone opens them
+- The photos you send also appear in the screensaver. You can turn this off in Settings, Family
+- If the TV is off, the message waits on your phone and goes when the TV answers while the phone app is open
+
 ## 1.2.5
 
 - The adhan on a sleeping TV, or over another app, now uses the TV's normal volume. On some TVs it was silent

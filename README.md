@@ -51,6 +51,7 @@ Midnight turns an Android TV into a calm home for the family: prayer times and a
 - Follow the recited verse with its tafsir, and count hifz repetitions
 - See the TV's screen on the phone, with the remote under it, and save a screenshot, once you allow it on the TV
 - Control the TV from anywhere, once you allow it on the TV: to help your parents with theirs, for example
+- Send photos, voice messages and a few words to the TV from anywhere. They wait on its home screen, and the photos appear in the screensaver
 - Several phones and several TVs: the TV lists its phones, and you can remove one without the others
 - Sleep, wake, or turn the TV off completely
 - A notification at each prayer, if you want one, with a button that stops the adhan on the TV
