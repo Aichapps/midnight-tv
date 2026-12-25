@@ -1,5 +1,32 @@
 # Versions
 
+## 1.2.5
+
+- The adhan on a sleeping TV, or over another app, now uses the TV's normal volume. On some TVs it was silent
+- It also starts more reliably when the TV was asleep
+
+## 1.2.4
+
+- Choosing your mosque no longer asks for an account: share it from the MAWAQIT app to Midnight Remote, or search for it in the phone app under Menu, Mosque
+
+## 1.2.3
+
+- Choose your mosque with the phone: Menu, Mosque. Find it on mawaqit.net and press one button, and the TV's home screen changes
+- The TV remembers the mosques you used, so you can go to calculated times and back
+- A new card for calculated prayer times, with a big clock, the time left until the next prayer, and the sky of the hour
+
+## 1.2.2
+
+- The adhan can wake a sleeping TV, and the TV goes back to sleep after it. The setup asks, and Settings, Prayer has a test for it
+- Choose your mosque from a list, in the setup too, and the home screen shows its times and iqama. The MAWAQIT app is not needed
+
+## 1.2.1
+
+- The basmalah is now recited between surahs, when listening verse by verse and in the mushaf. Only at-Tawba starts without it
+- Setup in Tunisia: choose your city from a list, no typing
+- Setup asks if you want the MAWAQIT app too, and opens it in the TV's store. TVs already set up are asked once
+- In Arabic, pages run from right to left, and the help line is translated
+
 ## 1.2
 
 - See the TV's screen on the phone, with the remote under it, and save a screenshot. Off until it is allowed on the TV, with a red sign while someone is watching
