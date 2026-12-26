@@ -6,6 +6,8 @@ Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires
 
 > **[Télécharger la dernière version](../../releases/latest)**. Commencez par `MidnightRemote` sur votre téléphone : il installe Midnight sur la TV.
 
+La version 1.6 permet de choisir le son des rappels sur la TV et rétablit la connexion au téléphone si Android arrête Midnight en arrière-plan. [1.6](https://github.com/Aichapps/midnight-tv/releases/tag/v1.6)
+
 **Midnight 1.5 · Un calendrier pour le téléphone et la TV**
 
 Sélectionnez la date près de l’horloge du téléviseur pour voir les dates hégiriennes et grégoriennes, les jours blancs, les rappels du vendredi et les dix dernières nuits du Ramadan. Le téléphone associé reprend le fuseau horaire et le décalage hégirien de la TV. Sur votre téléphone, ouvrez Menu → Calendrier et rappels TV. Choisissez le jour et l’heure, puis écrivez votre message. Une fois la confirmation reçue, vous pouvez ranger votre téléphone. La version 1.5 est requise sur les deux appareils.

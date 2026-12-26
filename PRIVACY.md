@@ -14,6 +14,8 @@ Midnight has no account, no ads and no analytics. It has one small server, used 
 
 The paired phone reads calendar dates, the city, time zone and Hijri adjustment from the TV. The TV stores each scheduled message, time and sender identifier locally. Anyone using the TV can see or cancel reminders. A phone can list and cancel its own reminders. Delivered or cancelled entries are removed. Missed entries expire after 24 hours. If you allow display over other apps, the message may appear over another app.
 
+In version 1.6, you can provide a custom reminder sound. The TV keeps the selected sound locally so it can play when your phone is disconnected.
+
 ## Messages for the family
 
 From the phone you can send photos, voice messages and a few words to the TV.

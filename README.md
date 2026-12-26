@@ -6,6 +6,8 @@ Midnight turns an Android TV into a calm home for the family: prayer times and a
 
 > **[Download the latest version](../../releases/latest)**. Start with `MidnightRemote` on your phone: it installs Midnight on the TV. To hear about new versions, choose **Watch → Custom → Releases**.
 
+Version 1.6 lets you choose the TV reminder sound and restores the phone connection if Android stops Midnight in the background. [1.6](https://github.com/Aichapps/midnight-tv/releases/tag/v1.6)
+
 **Midnight 1.5 · One calendar for your phone and TV**
 
 Select the date beside the TV clock to see Hijri and Gregorian dates together. Find the next White Days, Friday reminders and the last ten nights of Ramadan. Your paired phone uses the TV’s time zone and Hijri adjustment. On your phone, open Menu → Calendar & TV reminders. Pick a day, time and message. Once the TV confirms, you can put your phone away. Requires version 1.5 on both devices.

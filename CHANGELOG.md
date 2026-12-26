@@ -1,5 +1,11 @@
 # Versions
 
+## [1.6](https://github.com/Aichapps/midnight-tv/releases/tag/v1.6)
+
+- Choose a reminder sound on the TV. Use one of five built-in sounds, send your own from the phone or USB, or choose silence.
+- The phone connection restarts if Android stops Midnight in the background.
+- Fixed missing pictures on some cards.
+
 ## 1.5
 
 Update **both Midnight TV and Midnight Remote** to 1.5.
