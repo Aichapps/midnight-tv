@@ -6,6 +6,10 @@ Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires
 
 > **[Télécharger la dernière version](../../releases/latest)**. Commencez par `MidnightRemote` sur votre téléphone : il installe Midnight sur la TV.
 
+**Midnight 1.5 · Un calendrier pour le téléphone et la TV**
+
+Sélectionnez la date près de l’horloge du téléviseur pour voir les dates hégiriennes et grégoriennes, les jours blancs, les rappels du vendredi et les dix dernières nuits du Ramadan. Le téléphone associé reprend le fuseau horaire et le décalage hégirien de la TV. Sur votre téléphone, ouvrez Menu → Calendrier et rappels TV. Choisissez le jour et l’heure, puis écrivez votre message. Une fois la confirmation reçue, vous pouvez ranger votre téléphone. La version 1.5 est requise sur les deux appareils.
+
 <p align="center"><img src="images/home.jpg" alt="L'écran d'accueil : horaires de la mosquée, météo et Coran" width="100%"></p>
 
 <table>
@@ -29,6 +33,7 @@ Midnight fait de votre Android TV un accueil apaisant pour la famille : horaires
 - **Téléphone :** pavé tactile, volume, saisie de texte, envoi de vidéos YouTube, de photos et de vidéos vers la TV, suivi du verset et notifications de prière
 - **Aider à distance :** voir l'écran de la TV sur le téléphone et la contrôler depuis une autre maison, après accord sur la TV. Les commandes sont chiffrées ; le contrôle à distance est gratuit pendant les tests et pourra devenir une option payante. Tout ce qui marche sur votre Wi-Fi reste gratuit
 - **Messages pour la famille :** envoyez des photos, des messages vocaux et quelques mots à la TV, de partout. Ils attendent sur son accueil, et les photos passent dans l'écran de veille.
+- **Accueil simple pour les parents :** six gros boutons, dont un qui vous demande d'appeler.
 
 <p align="center"><img src="images/see-the-tv.jpg" alt="L'application du téléphone montrant l'écran de la TV, avec la télécommande en dessous" width="32%"><br><sub>L'écran de la TV sur le téléphone, ici en données mobiles</sub></p>
 

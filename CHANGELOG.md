@@ -1,5 +1,26 @@
 # Versions
 
+## 1.5
+
+Update **both Midnight TV and Midnight Remote** to 1.5.
+
+- Select the date next to the TV clock to open the Hijri and Gregorian calendars. Press OK to switch months, return to today or adjust the Hijri date by up to two days.
+- See upcoming White Days, Sunnah fasts, Fridays, Ramadan nights and Eids. Hijri dates are estimates and may differ from local announcements.
+- On your paired phone, open **Menu → Calendar & TV reminders**. Choose a date, tap **+ TV reminder**, then enter a time in the TV’s time zone and a message. Wait for confirmation. You can also schedule a reminder from the TV calendar.
+- The TV saves the reminder and plays a double chime when it appears. The phone can disconnect after confirmation. Allow display over other apps for reminders outside Midnight. A sleeping TV can show a missed reminder when it wakes within 24 hours.
+
+## 1.4.1
+
+- The theme changes only once at Maghrib, and the sunset animation is smoother
+- Adhkar and the Quran no longer play at the same time
+- A random theme stays the same until that part of the day is over
+
+## 1.4
+
+- Simple home for parents: six big buttons for the Quran, prayer times, television, family photos and messages, Makkah live and "Call me". Turn it on in Settings, Family
+- "Call me": the TV asks your phone for a call, also when you are away. Turn it on in the phone app: Menu, Family
+- Photos and messages for the family now go by themselves when the TV answers, also with the phone app closed
+
 ## 1.3.1
 
 - Ayat and the player on the home screen now share the same surah, place and volume

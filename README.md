@@ -6,6 +6,10 @@ Midnight turns an Android TV into a calm home for the family: prayer times and a
 
 > **[Download the latest version](../../releases/latest)**. Start with `MidnightRemote` on your phone: it installs Midnight on the TV. To hear about new versions, choose **Watch → Custom → Releases**.
 
+**Midnight 1.5 · One calendar for your phone and TV**
+
+Select the date beside the TV clock to see Hijri and Gregorian dates together. Find the next White Days, Friday reminders and the last ten nights of Ramadan. Your paired phone uses the TV’s time zone and Hijri adjustment. On your phone, open Menu → Calendar & TV reminders. Pick a day, time and message. Once the TV confirms, you can put your phone away. Requires version 1.5 on both devices.
+
 <p align="center"><img src="images/home.jpg" alt="The home screen: mosque times, weather and Quran" width="100%"></p>
 
 <table>
@@ -52,6 +56,7 @@ Midnight turns an Android TV into a calm home for the family: prayer times and a
 - See the TV's screen on the phone, with the remote under it, and save a screenshot, once you allow it on the TV
 - Control the TV from anywhere, once you allow it on the TV: to help your parents with theirs, for example
 - Send photos, voice messages and a few words to the TV from anywhere. They wait on its home screen, and the photos appear in the screensaver
+- A simple home screen for parents: six big buttons, with one that asks you to call
 - Several phones and several TVs: the TV lists its phones, and you can remove one without the others
 - Sleep, wake, or turn the TV off completely
 - A notification at each prayer, if you want one, with a button that stops the adhan on the TV
